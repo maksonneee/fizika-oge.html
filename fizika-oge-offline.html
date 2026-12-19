@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Физика ОГЭ: шпаргалка</title>
+<meta name="description" content="Мобильный справочник для подготовки к ОГЭ по физике. Содержит формулы с поиском, краткую теорию по разделам и тренажёр с проверкой ответов. Оформлен как тетрадь в клетку.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Физика ОГЭ">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Lora:wght@500;700&display=swap">
+<style>
+:root{--paper:#f7f9fd;--grid:#d3e2f6;--ink:#1d3a8f;--text:#23272f;--muted:#5d6676;--margin:#d9534f;--card:#ffffffcc;--ok:#1f8a4c;--bad:#c0392b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141a2b;--grid:#222d4a;--ink:#9db8ff;--text:#e6e9f2;--muted:#9aa3b8;--margin:#ff7a73;--card:#1b2340cc;--ok:#5ad08a;--bad:#ff8a7d;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a2b;--grid:#222d4a;--ink:#9db8ff;--text:#e6e9f2;--muted:#9aa3b8;--margin:#ff7a73;--card:#1b2340cc;--ok:#5ad08a;--bad:#ff8a7d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.5 "Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;min-height:100vh}
+main{max-width:640px;margin:0 auto;padding:16px 14px 90px 22px;border-left:2px solid var(--margin);margin-left:max(10px,calc(50% - 320px))}
+h1{font:700 26px/1.2 Lora,Georgia,serif;color:var(--ink);margin:6px 0 2px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--paper);border-top:1px solid var(--grid);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:5}
+nav button{flex:1;border:0;background:none;color:var(--muted);font:500 14px "Golos Text",sans-serif;padding:10px 4px;border-radius:10px}
+nav button[aria-selected="true"]{color:var(--ink);background:var(--card);font-weight:700;box-shadow:inset 0 -2px 0 var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+input[type=search]{width:100%;font:16px "Golos Text",sans-serif;padding:11px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);color:var(--text);margin-bottom:12px}
+h2{font:700 19px Lora,Georgia,serif;color:var(--ink);margin:20px 0 8px}
+.f{background:var(--card);border:1px solid var(--grid);border-radius:6px;padding:9px 12px;margin:0 0 8px}
+.f b{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.f span{font:500 18px/1.4 Lora,Georgia,serif;color:var(--ink);word-break:break-word}
+.f i{display:block;font-style:normal;font-size:13px;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--grid);border-radius:6px;margin:0 0 8px}
+summary{padding:12px;font-weight:700;color:var(--ink);cursor:pointer}
+details ul{margin:0;padding:0 14px 12px 30px}
+details li{margin:4px 0}
+.q{background:var(--card);border:1px solid var(--grid);border-radius:6px;padding:14px}
+.q p{margin:0 0 10px;font-weight:500}
+.o{display:block;width:100%;text-align:left;margin:6px 0;padding:11px 12px;border:1.5px solid var(--grid);border-radius:8px;background:var(--paper);color:var(--text);font:16px "Golos Text",sans-serif}
+.o.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--paper))}
+.o.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--paper))}
+.ex{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.btn{margin-top:12px;border:0;background:var(--ink);color:var(--paper);font:700 16px "Golos Text",sans-serif;padding:12px 18px;border-radius:8px}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--margin);outline-offset:2px}
+.hide{display:none}
+#acc{margin:0 0 14px}
+#acc input{width:100%;font:16px "Golos Text",sans-serif;padding:11px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--text);margin:8px 0}
+#acc .btn{margin-top:4px}
+.msg{font-size:13px;color:var(--muted);margin:4px 0}
+.lk{display:inline-block;margin:6px 14px 0 0;color:var(--ink);font-weight:700;font-size:14px}
+.n{background:var(--card);border:1px solid var(--grid);border-radius:6px;padding:10px 12px;margin:0 0 8px}
+.n h3{margin:0;font:700 17px Lora,Georgia,serif;color:var(--ink)}
+.n p{margin:2px 0 0;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Физика ОГЭ</h1>
+<p class="sub">Формулы, теория и тренажёр под рукой</p>
+<div id="acc" class="n"></div>
+<section id="t-f"><input type="search" id="s" placeholder="Найти формулу, например «давление»" aria-label="Поиск формул"><div id="fl"></div></section>
+<section id="t-t" class="hide"></section>
+<section id="t-q" class="hide"></section>
+<section id="t-n" class="hide"></section>
+<p class="note">Расчёты по умолчанию с g = 10 Н/кг. Перед экзаменом сверяйтесь со справочными данными из варианта.</p>
+</main>
+<nav role="tablist"><button role="tab" data-t="f" aria-selected="true">Формулы</button><button role="tab" data-t="t" aria-selected="false">Теория</button><button role="tab" data-t="q" aria-selected="false">Тренажёр</button><button role="tab" data-t="n" aria-selected="false">Задания</button></nav>
+<script>
+const F={"Механика":[["Скорость","v = s / t","м/с. Из км/ч в м/с: делить на 3,6"],["Плотность","ρ = m / V","кг/м³"],["Сила тяжести","F = m·g","g = 10 Н/кг"],["Сила упругости","F = k·Δx","k в Н/м"],["Сила трения скольжения","F = μ·N",""],["Давление","p = F / S","Па = Н/м²"],["Давление жидкости","p = ρ·g·h",""],["Сила Архимеда","F = ρж·g·Vпогр",""],["Работа","A = F·s","Дж"],["Мощность","N = A / t","Вт"],["Кинетическая энергия","E = m·v² / 2","Дж"],["Потенциальная энергия","E = m·g·h","Дж"],["Правило рычага","F₁·l₁ = F₂·l₂",""],["КПД","η = Aполезная / Aзатраченная · 100%",""],["Период и частота","T = t / N,  ν = 1 / T","Гц"],["Длина волны","λ = v·T = v / ν","м"]],
+"Тепловые явления":[["Нагревание и охлаждение","Q = c·m·Δt","Дж"],["Сгорание топлива","Q = q·m",""],["Плавление","Q = λ·m",""],["Парообразование","Q = L·m",""],["Тепловой баланс","Qотдан = Qполучен",""]],
+"Электричество":[["Сила тока","I = q / t","А"],["Напряжение","U = A / q","В"],["Закон Ома","I = U / R","Ом = В/А"],["Сопротивление проводника","R = ρ·l / S",""],["Последовательное соединение","I = I₁ = I₂,  U = U₁ + U₂,  R = R₁ + R₂",""],["Параллельное соединение","U = U₁ = U₂,  I = I₁ + I₂,  1/R = 1/R₁ + 1/R₂",""],["Работа тока","A = U·I·t","Дж"],["Мощность тока","P = U·I","Вт"],["Закон Джоуля–Ленца","Q = I²·R·t",""]],
+"Выражаем величину из формулы":[["Путь и время","s = v·t,  t = s / v","из v = s / t"],["Масса и объём","m = ρ·V,  V = m / ρ","из ρ = m / V"],["Второй закон Ньютона","a = F / m,  F = m·a,  m = F / a",""],["Сила и площадь","F = p·S,  S = F / p","из p = F / S"],["Глубина и плотность жидкости","h = p / (ρ·g),  ρ = p / (g·h)","из p = ρ·g·h"],["Работа, мощность, время","A = N·t,  t = A / N","из N = A / t"],["Рычаг","F₂ = F₁·l₁ / l₂,  l₂ = F₁·l₁ / F₂","из F₁·l₁ = F₂·l₂"],["Скорость из энергии","v = √(2E / m)","из E = m·v² / 2"],["Высота из энергии","h = E / (m·g)","из E = m·g·h"],["Полезная работа","Aполезная = η·Aзатраченная / 100%","из формулы КПД"],["Масса, теплоёмкость, нагрев","m = Q / (c·Δt),  c = Q / (m·Δt),  Δt = Q / (c·m)","из Q = c·m·Δt"],["Заряд и время","q = I·t,  t = q / I","из I = q / t"],["Напряжение и сопротивление","U = I·R,  R = U / I","из закона Ома"],["Мощность тока","I = P / U,  U = P / I,  P = I²·R = U² / R","из P = U·I и закона Ома"],["Два резистора параллельно","R = R₁·R₂ / (R₁ + R₂)","из 1/R = 1/R₁ + 1/R₂"],["Частота и период","T = 1 / ν,  ν = 1 / T",""],["Скорость волны","v = λ·ν,  λ = v / ν",""]],
+"Свет и атом":[["Закон отражения","угол падения = угол отражения",""],["Оптическая сила линзы","D = 1 / F","дптр, F в метрах"],["Формула тонкой линзы","1/F = 1/d + 1/f",""],["Состав ядра","A = Z + N","A нуклонов, Z протонов, N нейтронов"]]};
+const T=[["Механическое движение",["Равномерное движение: скорость постоянна, путь растёт пропорционально времени.","Относительность движения: скорость зависит от выбранного тела отсчёта.","На графике пути равномерное движение — прямая, наклон показывает скорость.","Равнодействующая сил вдоль одной прямой: одинаково направленные силы складываются, противоположные вычитаются."]],
+["Законы Ньютона",["Первый: без действия сил (или при их компенсации) тело сохраняет покой или равномерное прямолинейное движение.","Второй: a = F / m. Чем больше сила, тем больше ускорение; чем больше масса, тем меньше.","Третий: тела действуют друг на друга с равными по модулю и противоположными по направлению силами."]],
+["Давление и жидкости",["Давление растёт с глубиной и зависит от плотности жидкости.","Закон Паскаля: жидкость и газ передают давление во все стороны одинаково.","Тело тонет, если его плотность больше плотности жидкости, и плавает, если меньше.","Плавающее тело: сила Архимеда равна силе тяжести."]],
+["Работа и энергия",["Работа совершается, когда сила перемещает тело.","Полная механическая энергия — сумма кинетической и потенциальной.","Без трения механическая энергия сохраняется.","Простые механизмы дают выигрыш в силе, но не в работе."]],
+["Тепловые явления",["Диффузия подтверждает, что молекулы движутся и между ними есть промежутки.","Виды теплопередачи: теплопроводность, конвекция, излучение. В вакууме работает только излучение.","При нагревании внутренняя энергия растёт.","При плавлении и кипении температура не меняется, пока идёт переход."]],
+["Электрические явления",["Одноимённые заряды отталкиваются, разноимённые притягиваются.","Ток — упорядоченное движение заряженных частиц.","Амперметр включают последовательно, вольтметр параллельно.","Сопротивление растёт с длиной проводника и уменьшается с площадью сечения."]],
+["Магнитные явления",["Вокруг проводника с током есть магнитное поле.","Разноимённые полюса магнитов притягиваются, одноимённые отталкиваются.","Электромагнитная индукция: при изменении магнитного потока через контур в нём возникает ток."]],
+["Световые явления",["Свет в однородной среде распространяется прямолинейно.","При отражении угол падения равен углу отражения.","Собирающая линза даёт действительное изображение, если предмет дальше фокуса.","Преломление: на границе сред свет меняет направление."]],
+["Атом и ядро",["Атом состоит из ядра (протоны и нейтроны) и электронов.","Радиоактивность — самопроизвольный распад ядер.","Альфа-излучение — ядра гелия, бета — электроны, гамма — электромагнитные волны."]]];
+const Q=[["Единица силы в СИ?",["джоуль","ньютон","паскаль","ватт"],1,"Сила измеряется в ньютонах."],["Путь при v = 20 м/с за 30 с?",["50 м","600 м","1500 м","6000 м"],1,"s = v·t = 20·30 = 600 м."],["72 км/ч в м/с?",["7,2","20","72","259"],1,"72 : 3,6 = 20 м/с."],["Давление: F = 200 Н, S = 0,5 м²?",["100 Па","400 Па","200,5 Па","0,0025 Па"],1,"p = F / S = 400 Па."],["Сила тока при U = 12 В, R = 4 Ом?",["3 А","48 А","8 А","0,33 А"],0,"I = U / R = 3 А."],["Кинетическая энергия: m = 2 кг, v = 3 м/с?",["3 Дж","9 Дж","18 Дж","6 Дж"],1,"E = m·v² / 2 = 9 Дж."],["Как передаётся энергия от Солнца через вакуум?",["теплопроводностью","конвекцией","излучением","трением"],2,"В вакууме нет вещества, работает излучение."],["Рычаг в равновесии: 30 Н на плече 0,2 м. Сила на плече 0,6 м?",["90 Н","10 Н","3,6 Н","20 Н"],1,"F₂ = 30·0,2 / 0,6 = 10 Н."]];
+const $=s=>document.querySelector(s);
+function drawF(q){q=(q||"").toLowerCase();let h="";for(const k in F){const r=F[k].filter(x=>(x[0]+x[1]).toLowerCase().includes(q));if(r.length)h+="<h2>"+k+"</h2>"+r.map(x=>'<div class="f"><b>'+x[0]+'</b><span>'+x[1]+'</span>'+(x[2]?'<i>'+x[2]+'</i>':'')+'</div>').join("")}$("#fl").innerHTML=h||'<p class="sub">Ничего не найдено. Попробуйте другое слово.</p>'}
+drawF();$("#s").addEventListener("input",e=>drawF(e.target.value));
+$("#t-t").innerHTML=T.map(t=>'<details><summary>'+t[0]+'</summary><ul>'+t[1].map(x=>'<li>'+x+'</li>').join("")+'</ul></details>').join("");
+let qi=0,sc=0,done=false;
+function drawQ(){const el=$("#t-q");if(qi>=Q.length){saveRun(sc,Q.length);el.innerHTML='<div class="q"><p>Готово: '+sc+' из '+Q.length+'.</p><button class="btn" id="rs">Пройти заново</button></div>';$("#rs").onclick=()=>{qi=0;sc=0;drawQ()};return}
+const q=Q[qi];done=false;el.innerHTML='<div class="q"><p>'+(qi+1)+' из '+Q.length+'. '+q[0]+'</p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join("")+'<div class="ex hide" id="ex"></div><button class="btn hide" id="nx">Дальше</button></div>';
+el.querySelectorAll(".o").forEach(b=>b.onclick=()=>{if(done)return;done=true;const i=+b.dataset.i;if(i===q[2])sc++;el.querySelectorAll(".o").forEach(x=>{if(+x.dataset.i===q[2])x.classList.add("ok");else if(x===b)x.classList.add("bad")});$("#ex").textContent=(i===q[2]?"Верно. ":"Неверно. ")+q[3];$("#ex").classList.remove("hide");$("#nx").classList.remove("hide")});
+$("#nx").onclick=()=>{qi++;drawQ()}}
+drawQ();
+const N=[["Часть 1. Краткий ответ",[[1,"Соответствие: физические величины, единицы измерения, приборы, определения"],[2,"Соответствие: величины и приборы, технические устройства и лежащие в их основе явления"],[3,"Распознавание физических явлений по описанию опыта или жизненной ситуации"],[4,"Текст с пропусками: вставить слова из списка"],[5,"Выбор верного объяснения явления из четырёх"],[6,"Расчётная задача по механике, ответ числом"],[7,"Расчётная задача по механике, ответ числом"],[8,"Расчётная задача по тепловым явлениям, ответ числом"],[9,"Расчётная задача по электромагнитным явлениям, ответ числом"],[10,"Электромагнитные явления: цепи, оптические схемы, ответ числом"],[11,"Квантовые явления: атом и ядро, ответ числом"],[12,"Как изменяются величины: механические и тепловые процессы"],[13,"Как изменяются величины: электромагнитные и квантовые процессы"],[14,"Два верных утверждения из пяти: графики, таблицы, схемы"],[15,"Показания приборов с погрешностью, включение амперметра и вольтметра, выбор оборудования"],[16,"Два вывода из пяти по результатам описанных опытов"]]],["Часть 2. Развёрнутый ответ",[[17,"Экспериментальное задание: косвенные измерения или исследование зависимости"],[18,"Качественная задача по тексту физического содержания"],[19,"Качественная задача по практической ситуации или опыту"],[20,"Расчётная задача повышенного уровня, один раздел курса"],[21,"Расчётная задача высокого уровня, один раздел курса"],[22,"Комбинированная расчётная задача, формулы из двух разделов"]]]];
+const B="https://oge.fipi.ru/bank/index.php?proj=B24AFED7DE6AB5BC461219556CCA4F9B",NV="https://fipi.ru/navigator-podgotovki/navigator-oge/fi-9";
+$("#t-n").innerHTML='<p class="sub">Структура ОГЭ по физике: 22 задания. В открытом банке ФИПИ выберите фильтр «по номеру задания», а в навигаторе у каждой линии есть по 10 ссылок на примеры.</p>'+N.map(g=>'<h2>'+g[0]+'</h2>'+g[1].map(x=>'<div class="n"><h3>Задание '+x[0]+'</h3><p>'+x[1]+'</p><a class="lk" href="'+B+'" target="_blank" rel="noopener">Открытый банк</a><a class="lk" href="'+NV+'" target="_blank" rel="noopener">Навигатор ФИПИ</a></div>').join("")).join("");
+let ME=null;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function ld(){try{return JSON.parse(localStorage.getItem('fizOge'))||{}}catch(e){return {}}}
+function sv(d){try{localStorage.setItem('fizOge',JSON.stringify(d));return true}catch(e){return false}}
+function accView(msg){const a=$('#acc');
+if(ME){const r=ME.runs||[];const best=r.reduce((m,x)=>Math.max(m,x.s),0);
+a.innerHTML='<b>Вы вошли как '+esc(ME.login)+'</b><p class="msg">Попыток: '+r.length+(r.length?'. Лучший результат: '+best+' из '+Q.length+'.':'.')+(msg?' '+esc(msg):'')+'</p><button class="btn" id="out">Выйти</button>';
+$('#out').onclick=()=>{ME=null;const d=ld();delete d.last;sv(d);accView()};
+}else{
+a.innerHTML='<b>Войти по логину</b><p class="msg">Новый логин создаст аккаунт автоматически. Результаты хранятся на этом устройстве.</p><input id="lgn" maxlength="20" autocapitalize="none" autocomplete="off" placeholder="Логин (буквы, цифры, _ и -)" aria-label="Логин"><button class="btn" id="go">Войти</button><p class="msg" id="er">'+(msg?esc(msg):'')+'</p>';
+$('#go').onclick=login;$('#lgn').onkeydown=e=>{if(e.key==='Enter')login()};}}
+function login(){const v=$('#lgn').value.trim().toLowerCase();
+if(!/^[a-zа-яё0-9_-]{2,20}$/.test(v)){$('#er').textContent='Логин: 2–20 символов, буквы, цифры, _ или -.';return}
+const d=ld();d.users=d.users||{};const had=!!d.users[v];
+if(!had)d.users[v]={login:v,runs:[]};
+d.last=v;ME=d.users[v];
+if(!sv(d)){ME=null;$('#er').textContent='Браузер не разрешает сохранять данные. Отключите приватный режим и повторите.';return}
+accView(had?'С возвращением.':'Аккаунт создан.')}
+function saveRun(s,t){if(!ME)return;
+const d=ld();d.users=d.users||{};
+ME.runs=[...(ME.runs||[]),{s:s,t:t,d:Date.now()}].slice(-30);
+d.users[ME.login]=ME;
+accView(sv(d)?'Результат сохранён.':'Не удалось сохранить результат.')}
+(function(){const d=ld();if(d.last&&d.users&&d.users[d.last])ME=d.users[d.last];accView()})();
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected",x===b));["f","t","q","n"].forEach(k=>$("#t-"+k).classList.toggle("hide",k!==b.dataset.t));window.scrollTo(0,0)});
+</script>
+</body>
+</html>
